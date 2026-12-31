@@ -153,21 +153,21 @@ export const services: Service[] = [
     title: "Website Development",
     description:
       "Company profiles, landing pages, online stores, portals, dashboards and custom business websites — fast, accessible and SEO-ready.",
-    chips: ["Next.js", "React", "Landing pages", "Online stores"],
+    chips: ["Next.js", "React", "Online stores"],
     icon: "globe",
   },
   {
     title: "AI Voice Agents",
     description:
       "Voice receptionists and call workflows for clinics and service businesses, built on Retell AI and ElevenLabs and wired into your booking flow.",
-    chips: ["Retell AI", "ElevenLabs", "Clinics", "Booking"],
+    chips: ["Retell AI", "ElevenLabs", "Booking"],
     icon: "voice",
   },
   {
     title: "Business Systems & SaaS",
     description:
       "Operational systems and custom multi-tenant SaaS for client data, reporting, transactions, user management and internal processes.",
-    chips: ["CRM", "Dashboards", "Payments", "Auth"],
+    chips: ["CRM", "Payments", "Multi-tenant"],
     icon: "layers",
   },
   {
@@ -188,7 +188,7 @@ export const services: Service[] = [
     title: "Machine Learning",
     description:
       "NLP, speech, recommendation and time-series forecasting systems — from data and training through to deployment.",
-    chips: ["PyTorch", "TensorFlow", "Hugging Face", "RAG"],
+    chips: ["PyTorch", "TensorFlow", "Hugging Face"],
     icon: "brain",
   },
 ];

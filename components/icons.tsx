@@ -85,14 +85,6 @@ export function Plus(props: IconProps) {
   );
 }
 
-export function Sparkle(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.5l-1.9-5.7L4.5 11l5.6-2z" />
-      <path d="M18.5 3.5v3M17 5h3" />
-    </Stroke>
-  );
-}
 
 export function Github(props: IconProps) {
   return (
@@ -102,21 +94,6 @@ export function Github(props: IconProps) {
   );
 }
 
-export function Waveform(props: IconProps) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2.2}
-      strokeLinecap="round"
-      aria-hidden="true"
-      {...props}
-    >
-      <path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4" />
-    </svg>
-  );
-}
 
 export function Globe(props: IconProps) {
   return (

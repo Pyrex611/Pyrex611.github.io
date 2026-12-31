@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { LogoMark } from "./Logo";
+import ThemeToggle from "./ThemeToggle";
 import { Download } from "./icons";
 import { nav, site } from "@/lib/site";
 
@@ -76,6 +77,7 @@ export default function Navbar() {
             <Download width={15} height={15} />
             Résumé
           </a>
+          <ThemeToggle />
           <a className="btn btn-primary btn-sm nav-cta" href="#contact" onClick={close}>
             Start a project
           </a>
