@@ -1,0 +1,56 @@
+# Clifford Sesugh Bulya (Pyrexx)
+
+> Forward Deployed Engineer and AI/ML full-stack developer based in Abuja, Nigeria — working remotely worldwide. Founder of PyrexxAI.
+
+## Profile
+
+- Name: Clifford Sesugh Bulya (alias Pyrexx)
+- Role: Forward Deployed Engineer · AI/ML & Full-Stack Developer
+- Location: Abuja, Nigeria (GMT+1) · open to remote work worldwide
+- Experience: building and shipping production software since January 2020
+- Website: https://pyrexx.vercel.app
+- Email: gamboclifford11@gmail.com
+- Phone: +234 816 139 1301
+- GitHub: https://github.com/Pyrex611
+- Company: https://pyrexxai.com (PyrexxAI)
+
+## What Clifford does
+
+Designs, builds, deploys and maintains production systems end to end: websites, multi-tenant SaaS, AI voice agents, LLM automation and machine learning products.
+
+## Services
+
+- Website Development: company profiles, landing pages, online stores, portals, dashboards and custom business websites (Next.js, React).
+- AI Voice Agents: voice receptionists and call workflows for clinics and service businesses on Retell AI and ElevenLabs.
+- Business Systems & SaaS: operational systems and custom multi-tenant SaaS for client data, reporting, transactions, user management and internal processes.
+- Server & Infrastructure: deployment on AWS, GCP and Vercel with CI/CD, Docker, monitoring and backups.
+- Automation & Agents: LLM agents, API integrations, automated outreach, notifications, scraping and internal tools (MCP, n8n).
+- Machine Learning: NLP, speech, recommendation and time-series forecasting systems (PyTorch, TensorFlow, Hugging Face, RAG).
+
+## Selected projects
+
+- PyrexxAI — https://pyrexxai.com — AI voice receptionist platform for medspas, dental clinics and therapy groups; multi-tenant dashboard provisioning Retell AI agents from payment webhooks, plus a healthcare CRM.
+- Midas — https://midas.pyrexxai.com — Deliverability-first cold email and newsletter infrastructure with multi-mailbox rotation, bounded 5-send pacing, AI reply agents, Shadow-DOM embeds and a native MCP server with 38 tools.
+- Pyro — https://pyro-theta.vercel.app — Healthcare lead engine: clinic discovery from the NPPES registry and enrichment providers, deduplication with field-level provenance, 0–100 fit scoring and auditable exports.
+- Jay's Bistro — https://jays-bistro.vercel.app — Mobile-first ordering platform for 64 dishes with Paystack and WhatsApp checkout and a role-aware merchant console.
+- Wazobia — https://github.com/Pyrex611/wazobia-frontend — Dialogue-based speech-to-speech translator for three Nigerian languages (Whisper, Deepgram, NLLB).
+- Spotlex World — https://spotlex.vercel.app — SEO-ready Next.js marketing site for an environmental services company.
+
+## How to work with Clifford
+
+1. Requirement discussion — explain the problem or idea.
+2. Solution analysis — technical approach and the most suitable solution.
+3. Pricing and timeline proposal — cost, timeline, features and scope.
+4. Agreement and down payment — project starts after written agreement.
+5. Project development — built according to the agreed scope.
+6. Demo and revision — tested through a demo, minor revisions included.
+7. Final payment and delivery — code, files, access and assets delivered as agreed.
+8. Support and maintenance — deployment, fixes and further development.
+
+## FAQ
+
+- Can I consult first before starting a project? Yes — the first conversation is free and has no obligation.
+- Are small projects accepted? Yes, as long as requirements are clear, legal and feasible.
+- Is source code delivered? Yes, for custom projects after final payment, as agreed in writing.
+- Is there a bug warranty? Bugs caused by Clifford's work are fixed for free; third-party changes are excluded.
+- International clients? Yes — remote worldwide, overlapping with EST and PST as needed.
