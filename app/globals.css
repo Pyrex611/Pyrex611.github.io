@@ -96,7 +96,7 @@
   --ring-inner: rgba(255, 255, 255, 0.07);
   --aura: radial-gradient(circle at 50% 42%, rgba(59, 130, 246, 0.34), rgba(139, 92, 246, 0.16) 46%, transparent 70%);
   --status-bg: rgba(255, 255, 255, 0.04);
-  --hero-visual-opacity: 0.42;
+  --hero-visual-opacity: 0.34;
 
   --skip-bg: #ffffff;
   --skip-ink: #05070c;
@@ -206,7 +206,7 @@
   --ring-inner: rgba(37, 99, 235, 0.1);
   --aura: radial-gradient(circle at 50% 42%, rgba(37, 99, 235, 0.16), rgba(139, 92, 246, 0.08) 46%, transparent 70%);
   --status-bg: #ffffff;
-  --hero-visual-opacity: 0.3;
+  --hero-visual-opacity: 0.24;
 
   --skip-bg: #0f172a;
   --skip-ink: #ffffff;

@@ -131,35 +131,38 @@ export default function HeroAvatar() {
             <path d="M160 286 Q210 296 260 286 C256 306 238 318 210 318 C182 318 164 306 160 286 Z" />
           </clipPath>
           <clipPath id="m-torso-clip">
-            <path d="M92 498 C92 446 116 406 166 386 L254 386 C304 406 328 446 328 498 C314 501 300 502 286 502 L134 502 C120 502 106 501 92 498 Z" />
+            <path d="M96 498 C96 446 118 404 160 384 C172 394 190 400 210 400 C230 400 248 394 260 384 C302 404 324 446 324 498 C310 501 296 502 282 502 L138 502 C124 502 110 501 96 498 Z" />
           </clipPath>
         </defs>
 
         <ellipse cx="210" cy="494" rx="116" ry="14" fill="url(#m-shadow)" />
 
         <g className="av-body">
+          {/* hood behind the neck */}
+          <path d="M146 386 C160 360 260 360 274 386 C288 396 296 408 300 420 L120 420 C124 408 132 396 146 386 Z" fill="#17337f" />
+
           {/* neck */}
-          <rect x="183" y="318" width="54" height="76" rx="24" fill="url(#m-neck)" />
+          <rect x="183" y="318" width="54" height="88" rx="24" fill="url(#m-neck)" />
           <ellipse cx="210" cy="336" rx="35" ry="13" fill="#3a1c10" opacity="0.45" />
 
-          {/* torso */}
+          {/* torso with scoop neckline */}
           <g clipPath="url(#m-torso-clip)">
-            <path d="M92 498 C92 446 116 406 166 386 L254 386 C304 406 328 446 328 498 C314 501 300 502 286 502 L134 502 C120 502 106 501 92 498 Z" fill="url(#m-hood)" />
-            <path d="M116 430 C130 408 150 396 176 390 C148 405 128 428 118 464 Z" fill="#ffffff" opacity="0.14" />
-            <path d="M328 500 C324 454 302 414 262 392 C296 407 318 442 322 500 Z" fill="#0b1c4d" opacity="0.28" />
-            <ellipse cx="210" cy="398" rx="92" ry="22" fill="#0f2559" opacity="0.35" />
-            <path d="M100 478 C102 442 118 412 148 396" stroke="#bfdbfe" strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.35" />
+            <path d="M96 498 C96 446 118 404 160 384 C172 394 190 400 210 400 C230 400 248 394 260 384 C302 404 324 446 324 498 C310 501 296 502 282 502 L138 502 C124 502 110 501 96 498 Z" fill="url(#m-hood)" />
+            <path d="M118 432 C132 410 152 398 178 392 C150 407 130 430 120 466 Z" fill="#ffffff" opacity="0.14" />
+            <path d="M324 500 C320 456 300 416 260 394 C294 409 316 444 320 500 Z" fill="#0b1c4d" opacity="0.28" />
+            <ellipse cx="210" cy="404" rx="90" ry="20" fill="#0f2559" opacity="0.38" />
+            <path d="M104 478 C106 444 120 416 150 398" stroke="#bfdbfe" strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.35" />
           </g>
 
-          {/* hood collar */}
-          <path d="M150 386 C178 418 242 418 270 386 L283 406 C248 442 172 442 137 406 Z" fill="#1d3a91" />
-          <path d="M156 392 C181 418 239 418 264 392" stroke="#9dc2ff" strokeWidth="4" strokeLinecap="round" fill="none" opacity="0.5" />
+          {/* rolled hood collar */}
+          <path d="M158 384 C172 396 190 401 210 401 C230 401 248 396 262 384" stroke="#1d3a91" strokeWidth="16" strokeLinecap="round" fill="none" />
+          <path d="M160 381 C174 391 191 396 210 396 C229 396 246 391 260 381" stroke="#8bb7ff" strokeWidth="2.5" strokeLinecap="round" fill="none" opacity="0.45" />
 
           {/* drawstrings */}
-          <path d="M192 412 C190 426 188 438 187 450" stroke="#edf3ff" strokeWidth="5" strokeLinecap="round" fill="none" />
-          <path d="M228 412 C230 426 232 438 233 450" stroke="#edf3ff" strokeWidth="5" strokeLinecap="round" fill="none" />
-          <circle cx="187" cy="452" r="4.5" fill="#edf3ff" />
-          <circle cx="233" cy="452" r="4.5" fill="#edf3ff" />
+          <path d="M196 410 C193 424 190 436 188 448" stroke="#edf3ff" strokeWidth="5" strokeLinecap="round" fill="none" />
+          <path d="M224 410 C227 424 230 436 232 448" stroke="#edf3ff" strokeWidth="5" strokeLinecap="round" fill="none" />
+          <circle cx="188" cy="450" r="4.5" fill="#edf3ff" />
+          <circle cx="232" cy="450" r="4.5" fill="#edf3ff" />
 
           {/* waving arm */}
           <g className="av-wave">
@@ -212,12 +215,15 @@ export default function HeroAvatar() {
               d="M210 44 C280 44 332 98 334 176 C334 190 332 200 329 206 C322 180 312 162 298 150 C280 136 250 144 210 144 C170 144 140 136 122 150 C108 162 98 180 91 206 C88 200 86 190 86 176 C88 98 140 44 210 44 Z"
               fill="url(#m-hair)"
             />
-            <path d="M132 114 C156 92 190 80 224 78" stroke="#555b66" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.3" />
-            <path d="M146 128 C168 110 198 100 232 98" stroke="#4a4f59" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.28" />
-            <path d="M118 150 C128 128 146 112 168 102" stroke="#414650" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.3" />
-            <path d="M246 86 C270 92 292 106 306 126" stroke="#555b66" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.28" />
-            <path d="M262 104 C280 114 294 130 304 148" stroke="#474c56" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.28" />
-            <path d="M108 172 C112 160 118 148 126 138" stroke="#3b4049" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.3" />
+            <path d="M132 114 C156 92 190 80 224 78" stroke="#555b66" strokeWidth="2.2" strokeLinecap="round" fill="none" opacity="0.42" />
+            <path d="M146 128 C168 110 198 100 232 98" stroke="#4a4f59" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.38" />
+            <path d="M118 150 C128 128 146 112 168 102" stroke="#414650" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.4" />
+            <path d="M246 86 C270 92 292 106 306 126" stroke="#555b66" strokeWidth="2.2" strokeLinecap="round" fill="none" opacity="0.38" />
+            <path d="M262 104 C280 114 294 130 304 148" stroke="#474c56" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.38" />
+            <path d="M108 172 C112 160 118 148 126 138" stroke="#3b4049" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.4" />
+            <path d="M176 96 C200 86 232 86 254 96" stroke="#5b6170" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.32" />
+            <path d="M100 160 C108 138 122 122 140 110" stroke="#353a43" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.36" />
+            <path d="M280 112 C294 126 304 142 310 160" stroke="#3d424c" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.36" />
             <path d="M92 184 C96 194 100 202 106 210" stroke="#2b2e35" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.5" />
             <path d="M328 184 C324 194 320 202 314 210" stroke="#2b2e35" strokeWidth="2" strokeLinecap="round" fill="none" opacity="0.5" />
 
