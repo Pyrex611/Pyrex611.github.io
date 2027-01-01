@@ -12,9 +12,9 @@ function subscribe(callback: () => void) {
 }
 
 const getSnapshot = () =>
-  document.documentElement.dataset.theme === "light" ? "light" : "dark";
+  document.documentElement.dataset.theme === "dark" ? "dark" : "light";
 
-const getServerSnapshot = () => "dark" as const;
+const getServerSnapshot = () => "light" as const;
 
 export default function ThemeToggle() {
   const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
