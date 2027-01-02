@@ -96,7 +96,7 @@
   --ring-inner: rgba(255, 255, 255, 0.07);
   --aura: radial-gradient(circle at 50% 42%, rgba(59, 130, 246, 0.34), rgba(139, 92, 246, 0.16) 46%, transparent 70%);
   --status-bg: rgba(255, 255, 255, 0.04);
-  --hero-visual-opacity: 0.34;
+  --hero-visual-opacity: 0.58;
 
   --skip-bg: #ffffff;
   --skip-ink: #05070c;
@@ -206,7 +206,7 @@
   --ring-inner: rgba(37, 99, 235, 0.1);
   --aura: radial-gradient(circle at 50% 42%, rgba(37, 99, 235, 0.16), rgba(139, 92, 246, 0.08) 46%, transparent 70%);
   --status-bg: #ffffff;
-  --hero-visual-opacity: 0.24;
+  --hero-visual-opacity: 0.5;
 
   --skip-bg: #0f172a;
   --skip-ink: #ffffff;
@@ -854,7 +854,7 @@ p {
 
 .stage {
   position: relative;
-  width: min(100%, 460px);
+  width: min(106%, 500px);
   aspect-ratio: 1 / 1.08;
 }
 
@@ -914,21 +914,21 @@ p {
 
 .av-head {
   animation: av-bob 6.5s ease-in-out infinite;
-  transform-box: view-box;
-  transform-origin: 210px 330px;
+  transform-box: fill-box;
+  transform-origin: 50% 92%;
 }
 
 .av-tilt {
   transform: rotate(calc(var(--look-x, 0) * 2.4deg)) translateX(calc(var(--look-x, 0) * 3px));
   transition: transform 0.25s ease-out;
-  transform-box: view-box;
-  transform-origin: 210px 330px;
+  transform-box: fill-box;
+  transform-origin: 50% 92%;
 }
 
 .av-eyes {
   animation: av-blink 5.4s infinite;
-  transform-box: view-box;
-  transform-origin: 210px 208px;
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
 }
 
 .av-pupils {
@@ -1161,6 +1161,10 @@ p {
   margin: -1px -1px 0;
   border-bottom: 1px solid var(--line);
   overflow: hidden;
+}
+
+.project-art--plain {
+  display: none;
 }
 
 .project-art--voice {
@@ -1935,6 +1939,10 @@ details[open] .faq-icon {
     pointer-events: none;
   }
 
+  .hero-visual .stage {
+    width: 100%;
+  }
+
   .hero-visual .stage-ring {
     display: none;
   }
@@ -2051,12 +2059,96 @@ details[open] .faq-icon {
 @media (max-width: 640px) {
   .projects {
     grid-template-columns: 1fr;
+    gap: 0.9rem;
   }
 
+  /* Uniform preview cards: artwork + clamped copy always fit the same tile */
   .project,
   .project--featured,
   .project--wide {
     grid-column: span 1;
+    height: 436px;
+  }
+
+  .project-art {
+    height: 120px;
+  }
+
+  .project-art--plain {
+    display: grid;
+    place-items: center;
+    color: rgba(255, 255, 255, 0.92);
+    font-family: var(--font-display);
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    background:
+      radial-gradient(220px 120px at 18% 0%, rgba(255, 255, 255, 0.18), transparent 70%),
+      radial-gradient(260px 130px at 85% 100%, rgba(139, 92, 246, 0.5), transparent 70%),
+      linear-gradient(150deg, #2563eb, #1d4ed8 55%, #312e81);
+  }
+
+  .project-art--voice {
+    gap: 0.45rem;
+    padding: 0.7rem 0.95rem 0.8rem;
+  }
+
+  .project-art--email {
+    gap: 0.4rem;
+    padding: 0.7rem 0.95rem;
+  }
+
+  .voice-bubble {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.72rem;
+  }
+
+  .wave-bars {
+    height: 40px;
+  }
+
+  .mail-row {
+    padding: 0.4rem 0.55rem;
+  }
+
+  .project-body {
+    min-height: 0;
+    justify-content: center;
+  }
+
+  .project .tags {
+    margin-top: 0;
+  }
+
+  .project-desc {
+    flex: none;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .project-links {
+    flex: none;
+    gap: 0.35rem 0.55rem;
+    margin-top: 0.8rem;
+    padding-top: 0.7rem;
+  }
+
+  .link-arrow {
+    padding: 0.34rem 0.62rem;
+    font-size: 0.78rem;
+  }
+
+  .link-quiet {
+    gap: 0.25rem;
+    font-size: 0.78rem;
+  }
+
+  .link-arrow svg,
+  .link-quiet svg {
+    width: 13px;
+    height: 13px;
   }
 
   .services {

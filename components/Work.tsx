@@ -55,7 +55,13 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       data-reveal
       style={{ "--i": index % 3 } as CSSProperties}
     >
-      {project.art && <ProjectArt kind={project.art} />}
+      {project.art ? (
+        <ProjectArt kind={project.art} />
+      ) : (
+        <div className="project-art project-art--plain" aria-hidden="true">
+          {project.name.charAt(0)}
+        </div>
+      )}
       <div className="project-body">
         <p className="project-meta">{project.category}</p>
         <h3>{project.name}</h3>
